@@ -6,6 +6,9 @@ Falls back to ./output/entry.txt only where /output cannot be created (local run
 
 import os
 
+# The recipe is deliberately kept as one unbroken sentence for the contest.
+# Parentheses carry the flour-to-liquid ratio so the quantities stay memorable.
+# Nothing here formats or decorates the text; the file receives it verbatim.
 ENTRY = (
     "Stir 200g flour, 2 tsp baking powder, ½ tsp soda, 240ml buttermilk, "
     "1 egg, 30g brown butter, salt (5:6); rest 10 min; medium-low pan, "
